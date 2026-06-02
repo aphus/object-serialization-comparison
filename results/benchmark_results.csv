@@ -1,0 +1,4 @@
+format,object_count,runs,serialization_ms,deserialization_ms,cpu_ms,byte_size,simulated_transfer_ms,total_sync_ms,throughput_objects_per_second,human_readability
+JSON,1000,10,3.1059,2.4503,5.5562,404319,52.3455,57.9017,17271.26,High
+XML,1000,10,38.349,13.3265,51.6755,683886,74.7109,126.3863,7913.58,Very High
+Protocol Buffers,1000,10,3.824,3.2712,7.0952,218103,37.4482,44.5434,22450.67,Low

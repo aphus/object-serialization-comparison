@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+message Metadata {
+  string site = 1;
+  int32 version = 2;
+  bool active = 3;
+}
+
+message HistoryEntry {
+  int32 step = 1;
+  string action = 2;
+  double value = 3;
+}
+
+message SyncObject {
+  string object_id = 1;
+  string name = 2;
+  string category = 3;
+  int32 quantity = 4;
+  double price = 5;
+  repeated double ratings = 6;
+  repeated string tags = 7;
+  Metadata metadata = 8;
+  repeated HistoryEntry history = 9;
+}
+
+message SyncObjectList {
+  repeated SyncObject objects = 1;
+}

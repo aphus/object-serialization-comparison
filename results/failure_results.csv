@@ -1,0 +1,10 @@
+format,scenario,passed,detail
+JSON,Normal Site A to Site B rehydration,yes,"All 1,000 objects rehydrated and object_id values were preserved in order."
+JSON,Payload truncated during network transfer,yes,"Rejected truncated payload at 202,159 bytes with JSONDecodeError"
+JSON,Node B killed before deserialization,yes,"Site B failure simulated before object rehydration; 404,319 bytes were not acknowledged and must be retried from Site A."
+XML,Normal Site A to Site B rehydration,yes,"All 1,000 objects rehydrated and object_id values were preserved in order."
+XML,Payload truncated during network transfer,yes,"Rejected truncated payload at 341,943 bytes with ParseError"
+XML,Node B killed before deserialization,yes,"Site B failure simulated before object rehydration; 683,886 bytes were not acknowledged and must be retried from Site A."
+Protocol Buffers,Normal Site A to Site B rehydration,yes,"All 1,000 objects rehydrated and object_id values were preserved in order."
+Protocol Buffers,Payload truncated during network transfer,yes,"Rejected truncated payload at 109,051 bytes with DecodeError"
+Protocol Buffers,Node B killed before deserialization,yes,"Site B failure simulated before object rehydration; 218,103 bytes were not acknowledged and must be retried from Site A."
